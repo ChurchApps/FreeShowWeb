@@ -33,7 +33,9 @@ const links: SidebarConfig["links"] = {
 			{ title: "Templates", slug: "/docs/templates" },
 			{ title: "Scripture", slug: "/docs/scripture" },
 			{ title: "Calendar", slug: "/docs/calendar" },
-			{ title: "Actions", slug: "/docs/actions" }
+			{ title: "Functions", slug: "/docs/functions" },
+			{ title: "Actions", slug: "/docs/actions" },
+			{ title: "Scenes", slug: "/docs/scenes" },
 		],
 		Outputs: [
 			{ title: "Output", slug: "/docs/output" },

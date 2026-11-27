@@ -27,6 +27,10 @@ Enable "Overflow when reached end" to allow the time to go past the end time.
 
 In the overlays tab, there is a section called "Variables". Here you can currently create either text, or number. Use them to easily change the number or text value in any [variable item](./items#variable), on any slide. Most commonly used for a score counter.
 
+## Scenes
+
+A Scene is mostly useful for live streaming, where you want to set up multiple camera angles or output styles. Everything a scene does can be done with actions, but this simplifies the process a lot, and gives a neat preview. Read more [about scenes here](./scenes).
+
 ## Interactions
 
 Create a poll or quiz to interact with your audience.
