@@ -60,7 +60,7 @@ export const features: Features = [
 				content: true,
 				note: "Sync all your songs/settings with our integrated cloud sync. Use a repository linked to your local file system for media."
 			},
-			pp: { content: true, note: "Use a repository linked to your local file system." },
+			pp: { content: true },
 			ew: { content: false },
 			vp: { content: true, note: "Use a repository linked to your local file system." },
 			ol: { content: false },
@@ -177,7 +177,7 @@ export const features: Features = [
 	},
 	{
 		name: "Themes",
-		info: "Customize the look of the application",
+		info: "Customize the look of the application (not to be confused with templates for slides)",
 		programs: {
 			fs: { content: true },
 			pp: { content: false },
@@ -272,7 +272,7 @@ export const features: Features = [
 		info: "Create events and schedule actions",
 		programs: {
 			fs: { content: true },
-			pp: { content: false },
+			pp: { content: true },
 			ew: { content: false },
 			vp: { content: false },
 			ol: { content: false },
@@ -329,7 +329,7 @@ export const features: Features = [
 		info: "Show a live mirror of a screen or window on the presenters computer",
 		programs: {
 			fs: { content: true },
-			pp: { content: false },
+			pp: { content: true },
 			ew: { content: false },
 			vp: { content: false },
 			ol: { content: false },
