@@ -4,6 +4,7 @@
 	import Feature from "$lib/components/main/Feature.svelte"
 	import Icon from "$lib/components/main/Icon.svelte"
 	import Image from "$lib/components/main/Image.svelte"
+	import InfoBanner from "$lib/components/main/InfoBanner.svelte"
 	import Section from "$lib/components/main/Section.svelte"
 	import Video from "$lib/components/main/Video.svelte"
 	import Badges from "$lib/components/special/Badges.svelte"
@@ -262,6 +263,8 @@
 <Section style="padding: calc(var(--section-padding) / 2) var(--margin);" center>
 	<Badges />
 </Section>
+
+<InfoBanner />
 
 <style>
 	h1 {
