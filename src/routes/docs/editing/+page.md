@@ -60,7 +60,7 @@ In some places there is a textbox to change the CSS directly. You don't need to 
 
 ## Modes
 
-At the bottom you can change the edit mode, first you can click on "Chords" to [add chords](./chords). Also you can toggle "Text edit".
+At the top you can change the edit mode, first you can click on "Chords" to [add chords](./chords). Also you can toggle "Text edit".
 
 ### Text edit
 
@@ -72,6 +72,6 @@ Slides are seperated with an empty line, and labeled by **[Group name]**. And te
 
 This is a method of creating line breaks in some outputs but not in others at a given spot.
 
-At the bottom of the editor you can press the more options arrow to reveal a button that will insert these characters: "[_VB]" into the selected caret position. By default this behaves like a normal line break.
+You can right click to reveal a button that will insert these characters: "[_VB]" into the selected caret position. By default this behaves like a normal line break.
 
 But the power of this comes with using multiple outputs, in the output style settings you can click the "Lines" option to open a popup, where you can find a toggle to "Skip virtual break", on the outputs with this enabled the line will continue straight with no breaks. Often used in addition to reducing the lines amount to 2.
