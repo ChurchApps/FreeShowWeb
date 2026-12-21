@@ -17,7 +17,7 @@ This is the most common, and it is for adding text to a slide, or just a general
 
 ### Media
 
-This is for adding images or videos to your slide.
+This is for adding images or videos to your slides. To crop an image, simply double-click on it.
 
 ### Website
 
