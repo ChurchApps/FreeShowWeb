@@ -40,6 +40,7 @@ const links: SidebarConfig["links"] = {
 		Outputs: [
 			{ title: "Output", slug: "/docs/output" },
 			{ title: "NDI®", slug: "/docs/ndi" },
+			{ title: "Blackmagic", slug: "/docs/blackmagic" },
 			{ title: "Multiple outputs", slug: "/docs/outputs" },
 			{ title: "Styles", slug: "/docs/styles" },
 			{ title: "Livestreaming", slug: "/docs/livestreaming" }
