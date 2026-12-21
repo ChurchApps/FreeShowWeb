@@ -9,7 +9,7 @@ Arrangements are used to create different orders of slides in the same show, usi
 
 ## Creating a arrangement
 
-By default there is just one arrangement. To create a new arrangement, select a show and go to "Show" view. Then click on the "New arrangement" button at the bottom. You can click a arrangement to select it, or right click to rename.
+By default there is just one arrangement. To create a new arrangement, select a show in "Show" view. Then click on the "+" button at the top left (New arrangement), to the right of the show name. When there are multiple you can click on the arrangement name at the top to open a dropdown to switch or create new. Right click the name to rename or delete.
 
 ## Tools
 
