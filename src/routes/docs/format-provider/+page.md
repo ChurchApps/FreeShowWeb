@@ -19,7 +19,7 @@ Providers can use either a **Bearer API key** (default) or **OAuth2 + PKCE** for
 
 -   **Bearer token**: If the user enters an API key, FreeShow sends:
 
-```http
+```text
 Authorization: Bearer <apiKey>
 ```
 
