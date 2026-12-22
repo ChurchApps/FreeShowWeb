@@ -79,7 +79,8 @@ const links: SidebarConfig["links"] = {
 			{ title: ".project", slug: "/docs/format-project" },
 			// { title: '.template', slug: '/docs/format-template' }, // "fstemplate", "fst", "template", "json"
 			// { title: '.theme', slug: '/docs/format-theme' }, // "fstheme", "theme", "json"
-			{ title: ".fsb", slug: "/docs/format-bible" }
+			{ title: ".fsb", slug: "/docs/format-bible" },
+			{ title: "Service Provider API", slug: "/docs/format-provider" }
 		]
 }
 
